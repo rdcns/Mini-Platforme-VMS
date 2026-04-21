@@ -1,0 +1,6 @@
+asset_id,hostname,ip_address,os,environment,business_unit,owner_team,criticality,exposed_to_internet
+A001,SRV-WEB-01,192.168.1.10,Ubuntu,Production,E-commerce,Web Team,High,Yes
+A002,SRV-DB-01,192.168.1.20,Windows Server,Production,Finance,Database Team,Critical,No
+A003,LNX-APP-01,192.168.1.30,CentOS,Production,HR,Application Team,Medium,No
+A004,WIN-AD-01,192.168.1.40,Windows Server,Production,IT,Infra Team,Critical,No
+A005,SRV-WEB-02,192.168.1.50,Ubuntu,Preproduction,E-commerce,Web Team,Medium,Yes

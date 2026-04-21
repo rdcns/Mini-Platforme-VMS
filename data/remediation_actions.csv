@@ -1,0 +1,6 @@
+action_id,vuln_id,assigned_team,action_description,action_status,opened_date,due_date,closed_date
+R001,V001,Web Team,Apply Apache security patch,Open,2026-04-01,2026-04-10,
+R002,V002,Database Team,Test and deploy SQL Server patch,In Progress,2026-04-03,2026-04-15,
+R003,V003,Application Team,Upgrade OpenSSL package,Open,2026-04-05,2026-04-20,
+R004,V004,Infra Team,Restrict access and monitor domain controller,Open,2026-04-08,2026-04-09,
+R005,V005,Web Team,Update Nginx configuration and patch,Closed,2026-04-02,2026-04-12,2026-04-07

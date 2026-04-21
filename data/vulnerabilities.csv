@@ -1,0 +1,6 @@
+vuln_id,asset_id,cve,title,cvss_score,severity,detected_date,status,remediation_deadline,patch_available,exploit_known,internet_exposed,owner_team,comments
+V001,A001,CVE-2025-1234,Apache Remote Code Execution,9.8,Critical,2026-04-01,Open,2026-04-10,Yes,Yes,Yes,Web Team,Public exploit available
+V002,A002,CVE-2024-5678,SQL Server Privilege Escalation,8.4,High,2026-04-03,In Progress,2026-04-15,Yes,No,No,Database Team,Patch under testing
+V003,A003,CVE-2026-0001,Outdated OpenSSL Library,7.5,High,2026-04-05,Open,2026-04-20,Yes,No,No,Application Team,Library update needed
+V004,A004,CVE-2026-9999,Active Directory Zero-Day,10.0,Critical,2026-04-08,Open,2026-04-09,No,Yes,No,Infra Team,Temporary mitigation required
+V005,A005,CVE-2023-2222,Nginx Information Disclosure,5.3,Medium,2026-04-02,Closed,2026-04-12,Yes,No,Yes,Web Team,Fixed during maintenance
